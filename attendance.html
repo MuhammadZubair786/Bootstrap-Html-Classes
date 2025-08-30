@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .sidebar {
+        height: 100vh;
+        background-color: red;
+      }
+      .active {
+        background-color: blue;
+        border: 1px solid white;
+      }
+    </style>
+    <link
+      href="./bootstrap-5.3.7-dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row sidebar">
+        <div class="col col-lg-2">
+          <ul>
+            <li>Home</li>
+            <li  class="active">Attendance</li>
+            <li>Quiz</li>
+            <li>Payment</li>
+          </ul>
+        </div>
+        <div class="col col-lg-10">
+          <div class="container">
+            <div class="row mt-3">
+              <div class="col col-lg-3">
+                <div
+                  class="card"
+                  style="height: 200px; border: 2px solid white"
+                ></div>
+              </div>
+              <div class="col col-lg-3">
+                <div
+                  class="card"
+                  style="height: 200px; border: 2px solid white"
+                ></div>
+              </div>
+              <div class="col col-lg-3">
+                <div
+                  class="card"
+                  style="height: 200px; border: 2px solid white"
+                ></div>
+              </div>
+              <div class="col col-lg-3">
+                <div
+                  class="card"
+                  style="height: 200px; border: 2px solid white"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
